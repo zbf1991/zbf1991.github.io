@@ -77,6 +77,22 @@ Bingfeng Zhang, Associate Professor at the School of Control Science and Enginee
 
 # 🎓 Alumni
 
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/graduates-2026.jpg' alt="2026 graduates" width="100%" style="max-width:100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**唐浩 (Hao Tang)** — 2026级，硕士，现就职于中车。
+
+**何万奇 (Wanqi He)** — 2026级，硕士，现就职于赛力斯。
+
+**姜晓辉 (Xiaohui Jiang)** — 2026级，硕士，现就职于赛力斯。
+
+**刘梦瑜 (Mengyu Liu)** — 2026级，硕士，现就职于中石油。
+
+**田硕尘 (Shuochen Tian)** — 2026级，硕士，现就职于海尔。
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/graduates-2025.jpg' alt="2025 graduates" width="100%" style="max-width:100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
