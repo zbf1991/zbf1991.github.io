@@ -75,6 +75,20 @@ Bingfeng Zhang, Associate Professor at the School of Control Science and Enginee
 
 
 
+# 🎓 Alumni
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/graduates-2024.jpg' alt="2024 graduates" width="100%" style="max-width:100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**庞健 (Jian Pang)** — 2024级，博士，现就职于吉利。
+
+**迟瀚扬 (Hanyang Chi)** — 2024级，硕士，现于西北工业大学攻读博士学位。
+
+**高旭茹 (Xuru Gao)** — 2024级，硕士，现就职于比亚迪。
+
+</div>
+</div>
+
 # 🎖 Honors and Awards
 - *2025.11* 山东省人工智能学会自然科学奖二等奖 (排名1). 
 - *2024.12* 江苏省计算机学会自然科学奖三等奖（排名2）. 
