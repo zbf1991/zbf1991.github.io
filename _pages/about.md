@@ -51,14 +51,27 @@ Bingfeng Zhang, Associate Professor at the School of Control Science and Enginee
 
 <!--- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**-->
 
-- **Bingfeng Zhang**, Siyue Yu, Jimin Xiao, Yunchao Wei, Yao Zhao. Frozen CLIP-DINO: A Strong Backbone for Weakly Supervised Semantic Segmentation. **TPAMI 2025**.
+\* denotes corresponding author.
+
+- **Bingfeng Zhang**, Siyue Yu, Hui Li, Jiahua Lin, Wenwu Wang, and Jimin Xiao. The Power of Prior: Training-Free Open-Vocabulary Semantic Segmentation with LLaVA. **CVPR 2026**.
+- Shuxiang Feng, Wanqi He, Jianwei Li, Jiahua Lin, **Bingfeng Zhang\***. From Image to Patch: Progressive Refinement for Training-Free Open-Vocabulary Semantic Segmentation. **ICIG 2026**.
+- Liheng Zhang, Jin Wang, Hui Li, **Bingfeng Zhang\***, and Weifeng Liu. HCC-3D: Hierarchical Compensatory Compression for 98% 3D Token Reduction in Vision-Language Models. **AAAI 2026**.
+- Hanyang Chi, Mengyu Liu, Jin Wang, Xuru Gao, Guixun Luo, **Bingfeng Zhang\***, and Weifeng Liu. Cross-Hierarchical Decoding with SAM for Semi-Supervised Medical Image Segmentation. **IEEE TCSVT 2025**.
+- Jin Wang, **Bingfeng Zhang\***, Jian Pang, Weifeng Liu\*, Baodi Liu, and Honglong Chen. Unbiased Semantic Decoding With Vision Foundation Models for Few-Shot Segmentation. **IEEE TNNLS 2025**.
+- **Bingfeng Zhang**, Jimin Xiao, Jianbo Jiao\*, Yunchao Wei, and Yao Zhao. Frozen CLIP-DINO: A Strong Backbone for Weakly Supervised Semantic Segmentation. **IEEE TPAMI 2025**.
+- **Bingfeng Zhang**, Jimin Xiao\*, Yunchao Wei, Kaizhu Huang, Shan Luo, and Yao Zhao. Dynamic Feature Regularized Loss for Weakly Supervised Semantic Segmentation. **Pattern Recognition 2025**.
+- Wanqi He, **Bingfeng Zhang\***, Jian Pang, Weifeng Liu, Baodi Liu, and Honglong Chen. Balancing semantic and structural decoding for fMRI-to-image reconstruction. **Expert Systems with Applications 2025**.
+- Hao Tang, Siyue Yu, Jian Pang, **Bingfeng Zhang\***. A Training-free Synthetic Data Selection Method for Semantic Segmentation. **AAAI 2025**.
+- **Bingfeng Zhang**, Xuru Gao, Siyue Yu, Weifeng Liu\*. Enhanced online CAM: Single-stage weakly supervised semantic segmentation via collaborative guidance. **Pattern Recognition 2024**.
 - Jin Wang, **Bingfeng Zhang\***, Jian Pang, Honglong Chen, Weifeng Liu\*. Rethinking prior information generation with clip for few-shot segmentation. **CVPR 2024**.
-- **Bingfeng Zhang**, Siyue Yu, Jimin Xiao, Yunchao Wei, Yao Zhao. Frozen CLIP: A Strong Backbone for Weakly Supervised Semantic Segmentation. **CVPR 2024** (Spotlight).
-- Hanyang Chi, Jian Pang, **Bingfeng Zhang\***, Weifeng Liu. Adaptive bidirectional displacement for semi-supervised medical image segmentation. **CVPR 2024**. (Corresponding Author)
-- **Bingfeng Zhang**, Jimin Xiao, Yunchao Wei, and Yao Zhao. Credible Dual-Expert learning for weakly supervised semantic segmentation. **IJCV 2023**.
-- **Bingfeng Zhang**, Jimin Xiao, Jianbo Jiao, Yunchao Wei, and Yao Zhao. Affinity attention graph neural network for weakly supervised semantic segmentation. **IEEE TPAMI 2022**.
-- **Bingfeng Zhang**, Jimin Xiao, and Terry Qin. Self-guided and cross-guided learning for few-shot segmentation. **CVPR 2021**.
-- **Bingfeng Zhang**, Jimin Xiao, Yunchao Wei, Mingjie Sun, and Kaizhu Huang. Reliability does matter: An end-to-end weakly supervised semantic segmentation approach. **AAAI 2020** (Spotlight).
+- **Bingfeng Zhang**, Siyue Yu, Yunchao Wei, Yao Zhao, Jimin Xiao\*. Frozen CLIP: A Strong Backbone for Weakly Supervised Semantic Segmentation. **CVPR 2024** (Spotlight).
+- Hanyang Chi, Jian Pang, **Bingfeng Zhang\***, Weifeng Liu. Adaptive bidirectional displacement for semi-supervised medical image segmentation. **CVPR 2024**.
+- **Bingfeng Zhang**, Siyue Yu, Xuru Gao, Mingjie Sun, Eng Gee Lim, Jimin Xiao. Adversarial erasing transformer for weakly supervised semantic segmentation. **ECAI 2024** (Oral).
+- **Bingfeng Zhang**, Jimin Xiao\*, Yunchao Wei, Yao Zhao. Credible dual-expert learning for weakly supervised semantic segmentation. **IJCV 2023**.
+- **Bingfeng Zhang**, Jimin Xiao\*, Jianbo Jiao, Yunchao Wei, and Yao Zhao. Affinity attention graph neural network for weakly supervised semantic segmentation. **IEEE TPAMI 2022**.
+- **Bingfeng Zhang**, Jimin Xiao\*, Yunchao Wei, Kaizhu Huang, Shan Luo, and Yao Zhao. End-to-end weakly supervised semantic segmentation with reliable region mining. **Pattern Recognition 2022**.
+- **Bingfeng Zhang**, Jimin Xiao\*, Terry Qin. Self-guided and cross-guided learning for few-shot segmentation. **CVPR 2021**.
+- **Bingfeng Zhang**, Jimin Xiao\*, Yunchao Wei, Mingjie Sun, and Kaizhu Huang. Reliability does matter: An end-to-end weakly supervised semantic segmentation approach. **AAAI 2020** (Spotlight).
 
 
 
